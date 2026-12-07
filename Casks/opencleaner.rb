@@ -1,6 +1,6 @@
 cask "opencleaner" do
-  version "0.3.24"
-  sha256 "4f03c423673927abc1664d0a9f41be6b272a116b55e47a8a2fd9ecd00d0429b5"
+  version "0.3.25"
+  sha256 "e80afd82f87eded5be5d11b37c58732b5900c7bec61d05c2baf5fac4105bb005"
 
   url "https://github.com/BuiHung1612/OpenCleaner/releases/download/v#{version}/OpenCleaner.dmg"
   name "OpenCleaner"
